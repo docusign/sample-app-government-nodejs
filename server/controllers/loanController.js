@@ -135,7 +135,7 @@ const createController = async (req, res, next) => {
 
 /**
  * Gets the loan amount the user inputted in their loan application envelope
- * and return the lender name based on that.
+ * and returns the lender name based on that.
  */
 const submitLoanController = async (req, res, next) => {
   // Check the access token, which will also update the token

@@ -101,7 +101,7 @@ app.use((err, req, res, next) => {
 
     res.status(500).send({
       title: errorText.docusignApiError,
-      description: `<b>Status code: ${statusCode}</b><br></br>${errorText.unknownError}`,
+      description: `<b>Status code: 500</b><br></br>${errorText.unknownError}`,
     });
   }
 });
