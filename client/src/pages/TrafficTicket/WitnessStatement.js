@@ -17,7 +17,7 @@ function WitnessStatement({ text, formText, btsText }) {
     policeName
   );
 
-  // Sends POST request to server with phone number to sends
+  // Sends POST request to server with phone number to send
   // an SMS delivery to the given phone, then updates the title
   // and description of the page.
   async function handleSubmit(event) {

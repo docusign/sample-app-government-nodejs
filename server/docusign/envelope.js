@@ -132,7 +132,7 @@ const createBrand = async (args) => {
     // Call the eSignature REST API to create the brand
     results = await accountsApi.createBrand(args.accountId, callback);
 
-    // The results contains only one brand object with info about the
+    // The results contain only one brand object with info about the
     // brand we just created, so get the corresponding brandId
     brandId = results.brands[0].brandId;
   }
